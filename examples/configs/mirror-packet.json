@@ -1,0 +1,10 @@
+{
+  "PERIODIC": 0,
+  "CURV": 0.001,
+  "LAYER": 1.28,
+  "WIDTH": 1.5,
+  "SEED_B": 1e-7,
+  "STEPS": 500,
+  "REPORT": 100,
+  "FS": 5
+}

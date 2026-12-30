@@ -1,0 +1,23 @@
+# Solver dependencies, generated kernels, builds and local runs
+/build/
+/runs/
+/upstream/
+/archives/
+*.o
+*.a
+*.f32
+*.i32
+*.f64
+*.npz
+*.npy
+*.log
+*.zip
+*.tar.gz
+*.tgz
+# Python and local settings
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.env
+.DS_Store
